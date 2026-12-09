@@ -1,0 +1,21 @@
+# Rongduo Han · Personal website
+
+Bilingual academic and engineering homepage, published at https://a12910.github.io/.
+
+## Local preview
+
+Run `python3 -m http.server 8765` in this folder, then open http://localhost:8765/.
+
+## Edit
+
+- `index.html`: biography, research, publications, experience, projects, education.
+- Each translated text uses adjacent `lang="en"` and `lang="zh-CN"` spans.
+- `styles.css`: responsive layout and print styling.
+- `main.js`: language switch, local preference, `?lang=en` / `?lang=zh` URLs.
+- No framework, build step, third-party scripts, analytics, or remote fonts.
+
+## GitHub Pages
+
+Publish the root of the `main` branch in repository **a12910/a12910.github.io** using Settings → Pages → Deploy from a branch. Keep `.nojekyll` in the root.
+
+Only this directory is intended for publication; source CVs, private backups and contact phone numbers are excluded.
