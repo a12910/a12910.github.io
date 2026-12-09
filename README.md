@@ -19,3 +19,7 @@ Run `python3 -m http.server 8765` in this folder, then open http://localhost:876
 Publish the root of the `main` branch in repository **a12910/a12910.github.io** using Settings → Pages → Deploy from a branch. Keep `.nojekyll` in the root.
 
 Only this directory is intended for publication; source CVs, private backups and contact phone numbers are excluded.
+
+## Publication archive and portrait
+
+`publications.html` contains 26 public publications, accepted papers, reports and protocols, grouped by field. Unconfirmed submissions are omitted. First and co-first authored works have the `first-author` class. The portrait uses CSS cropping of the supplied original in `assets/`; adjust `.profile-photo img` to change the visible crop. Language choice is carried between the home and archive pages.
