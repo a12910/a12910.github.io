@@ -1,0 +1,391 @@
+[
+  {
+    "key": "PreCoMem:",
+    "authors": [
+      "Jian Zhong",
+      "Zeyu Liu",
+      "Pingchuan Cao",
+      "Rongduo Han",
+      "Shunye Tang",
+      "Guohuan Xie",
+      "Mingyuan Qin",
+      "Ran Ji",
+      "Xiao Liang",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "source": "https://arxiv.org/abs/2610.29467"
+  },
+  {
+    "key": "EvalMem:",
+    "authors": [
+      "Zeyu Liu",
+      "Jian Zhong",
+      "Rongduo Han",
+      "Ziyang Wu",
+      "Shunye Tang",
+      "Chenghao He",
+      "Yaxuan Yang",
+      "Yihang Qiu",
+      "Ailing Wang",
+      "Xiao Liang",
+      "Guohuan Xie",
+      "Xiaokang Xue",
+      "Gongchen Li",
+      "Haining Zhang",
+      "Wei Wang"
+    ],
+    "source": "https://arxiv.org/abs/2609.22231"
+  },
+  {
+    "key": "SCONE:",
+    "authors": [
+      "Cihan Ruan",
+      "Lebin Zhou",
+      "Rongduo Han",
+      "Linyi Han",
+      "Bingqing Zhao",
+      "Chenchen Zhu",
+      "Wei Jiang",
+      "Wei Wang",
+      "Nam Ling"
+    ],
+    "source": "https://arxiv.org/abs/2602.06157"
+  },
+  {
+    "key": "Thinking Like Van Gogh:",
+    "authors": [
+      "Lebin Zhou",
+      "Jingchuan Xiao",
+      "Zhendong Wang",
+      "Jinhao Wang",
+      "Rongduo Han",
+      "Nam Ling",
+      "Cihan Ruan"
+    ],
+    "source": "https://arxiv.org/abs/2601.10075"
+  },
+  {
+    "key": "A3:",
+    "authors": [
+      "Yuxiang Chai",
+      "Shunye Tang",
+      "Han Xiao",
+      "Weifeng Lin",
+      "Hanhao Li",
+      "Jiayu Zhang",
+      "Liang Liu",
+      "Pengxiang Zhao",
+      "Guangyi Liu",
+      "Guozhi Wang",
+      "Shuai Ren",
+      "Rongduo Han",
+      "Haining Zhang",
+      "Siyuan Huang",
+      "Hongsheng Li"
+    ],
+    "source": "https://aclanthology.org/2026.findings-acl.184/"
+  },
+  {
+    "key": "Design and Challenges of Mental Health",
+    "authors": [
+      "Yixue Cai",
+      "Xiyan Su",
+      "Dongpeng Yao",
+      "Rongduo Han",
+      "Nan Gao",
+      "Haining Zhang"
+    ],
+    "source": "https://arxiv.org/abs/2510.18158"
+  },
+  {
+    "key": "An Automated Multi-Modal Evaluation",
+    "authors": [
+      "Meiping Wang",
+      "Jian Zhong",
+      "Rongduo Han",
+      "Liming Kang",
+      "Zhengkun Shi",
+      "Xiao Liang",
+      "Xing Lin",
+      "Nan Gao",
+      "Haining Zhang"
+    ],
+    "source": "https://arxiv.org/abs/2508.09507"
+  },
+  {
+    "key": "Space-map:",
+    "authors": [
+      "Rongduo Han",
+      "Cihan Ruan",
+      "Bingqing Zhao",
+      "Yuqi Tan",
+      "Emma Monte",
+      "Bei Wei",
+      "Joanna Bi",
+      "Thomas V. Karathanos",
+      "Rozelle Laquindanum",
+      "Gregory W. Charville",
+      "Yiing Lin",
+      "Nam Ling",
+      "James M. Ford",
+      "Garry P. Nolan",
+      "Meng Wang",
+      "Chenchen Zhu",
+      "Michael P. Snyder"
+    ],
+    "source": "https://www.nature.com/articles/s41592-026-03310-8"
+  },
+  {
+    "key": "MemoryPlayback:",
+    "authors": [
+      "Qinyi Luo",
+      "Shunye Tang",
+      "Rongduo Han",
+      "Meiping Wang",
+      "Siyi Dong",
+      "Hong Liu",
+      "Xiao Liang",
+      "Chenghao He",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "source": "https://link.springer.com/chapter/10.1007/978-981-92-3557-5_7"
+  },
+  {
+    "key": "From Pixels to Nucleotides:",
+    "authors": [
+      "Cihan Ruan",
+      "Lebin Zhou",
+      "Bingqing Zhao",
+      "Rongduo Han",
+      "Qiming Yuan",
+      "Chenchen Zhu",
+      "Linyi Han",
+      "Liang Yang",
+      "Wei Wang",
+      "Wei Jiang",
+      "Nam Ling"
+    ],
+    "source": "https://openaccess.thecvf.com/content/CVPR2026F/html/Ruan_From_Pixels_to_Nucleotides_End-to-End_Token-Based_Video_Compression_for_DNA_CVPRF_2026_paper.html"
+  },
+  {
+    "key": "An Entropy-Driven",
+    "authors": [
+      "Meiping Wang",
+      "Rongduo Han",
+      "Zhixiang Yang",
+      "Liming Kang",
+      "Nan Gao",
+      "Shihao Song",
+      "Yuelong Zhu",
+      "Chenghao He",
+      "Jing Xiang",
+      "Haining Zhang"
+    ],
+    "source": "https://api.crossref.org/works/10.1016/j.eswa.2025.130293"
+  },
+  {
+    "key": "Post-Xenium",
+    "authors": [
+      "Joanna Bi",
+      "Chenchen Zhu",
+      "Thomas Karathanos",
+      "Rongduo Han"
+    ],
+    "source": "https://api.crossref.org/works/10.17504/protocols.io.36wgqep6xgk5/v1"
+  },
+  {
+    "key": "DSI-ResCNN:",
+    "authors": [
+      "Cihan Ruan",
+      "Liang Yang",
+      "Rongduo Han",
+      "Shan Gao",
+      "Haoyu Wu",
+      "Qiming Yuan",
+      "Yanting Guo",
+      "Nam Ling"
+    ],
+    "source": "https://api.crossref.org/works/10.1109/ACCESS.2025.3549673"
+  },
+  {
+    "key": "Automated Construction of High-quality",
+    "authors": [
+      "Liming Kang",
+      "Rongduo Han",
+      "Meiping Wang",
+      "Zhixiang Yang",
+      "Nan Gao",
+      "Haining Zhang"
+    ],
+    "source": "https://link.springer.com/chapter/10.1007/978-981-95-0014-7_31"
+  },
+  {
+    "key": "MESA:",
+    "authors": [
+      "Rongduo Han",
+      "Zeyu Liu",
+      "Jian Zhong",
+      "Shunye Tang",
+      "Ziyang Wu",
+      "Chenghao He",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "source": "Author-provided camera-ready manuscript"
+  },
+  {
+    "key": "Auditing Label-Free",
+    "authors": [
+      "Rongduo Han",
+      "Chenghao He",
+      "Zhengkun Shi",
+      "Jian Zhong",
+      "Meiping Wang",
+      "Shunye Tang",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "source": "Author-provided camera-ready manuscript"
+  },
+  {
+    "key": "TutorForge:",
+    "authors": [
+      "Jian Zhong",
+      "Meiping Wang",
+      "Zeyu Liu",
+      "Rongduo Han",
+      "Shunye Tang",
+      "Pingchuan Cao",
+      "Guohuan Xie",
+      "Houlin Wei",
+      "Ziyang Wu",
+      "Tianyu Lin",
+      "Xudong Li",
+      "Huihui Yuan",
+      "Lvjian Hong",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "source": "https://guohuan-xie.github.io/",
+    "note": "Lvjian Hong spelling confirmed by the site owner on 2026-12-09"
+  },
+  {
+    "key": "ProDiag:",
+    "authors": [
+      "Yihang Qiu",
+      "Rongduo Han",
+      "Danfeng Shen",
+      "Runqi Lin",
+      "Xiao Liang",
+      "Haining Zhang",
+      "Wei Wang"
+    ],
+    "source": "https://2026.pricai.org/program/posters",
+    "role_en": "Second author",
+    "role_zh": "第二作者",
+    "note": "Final conference-program order confirmed by the site owner on 2026-12-09"
+  },
+  {
+    "key": "LLM Evaluation Panel Selection",
+    "authors": [
+      "Zhixiang Yang",
+      "Rongduo Han",
+      "Xiaoteng Pan",
+      "Liming Kang",
+      "Meiping Wang",
+      "Nan Gao",
+      "Haining Zhang"
+    ],
+    "source": "Author-provided CV"
+  },
+  {
+    "key": "RLOptimBench:",
+    "authors": [
+      "Qingyu Yin",
+      "Yanxu Chen",
+      "Rongduo Han",
+      "Zhennan Shen",
+      "Chak Tou Leong",
+      "Zhilin Wang",
+      "Yanshu Li",
+      "Jiaheng Zhang"
+    ],
+    "source": "Author-provided CV"
+  },
+  {
+    "key": "Tactile Information Coding",
+    "authors": [
+      "Rongduo Han",
+      "Cihan Ruan",
+      "Shunye Tang",
+      "Haoyu Wu",
+      "Nam Ling",
+      "Haining Zhang"
+    ],
+    "source": "https://www.scu.edu/media/school-of-engineering/pdfs/faculty-and-staff/faculty-pages/Ling-CV.pdf"
+  },
+  {
+    "key": "HDCompression-DNA:",
+    "authors": [
+      "Cihan Ruan",
+      "Lei Lu",
+      "Rongduo Han",
+      "Wei Jiang",
+      "Wei Wang",
+      "Haoyu Wu",
+      "Qiming Yuan",
+      "Yanting Guo",
+      "Yanzhi Wang",
+      "Nam Ling"
+    ],
+    "source": "https://www.scu.edu/media/school-of-engineering/pdfs/faculty-and-staff/faculty-pages/Ling-CV.pdf"
+  },
+  {
+    "key": "HybridFlow-DNA:",
+    "authors": [
+      "Cihan Ruan",
+      "Rongduo Han",
+      "Shan Gao",
+      "Lei Lu",
+      "Wei Jiang",
+      "Wei Wang",
+      "Haoyu Wu",
+      "Nam Ling"
+    ],
+    "source": "https://www.scu.edu/media/school-of-engineering/pdfs/faculty-and-staff/faculty-pages/Ling-CV.pdf"
+  },
+  {
+    "key": "Robust DNA Image",
+    "authors": [
+      "Cihan Ruan",
+      "Liang Yang",
+      "Rongduo Han",
+      "Shan Gao",
+      "Haoyu Wu",
+      "Nam Ling"
+    ],
+    "source": "https://www.scu.edu/media/school-of-engineering/pdfs/faculty-and-staff/faculty-pages/Ling-CV.pdf"
+  },
+  {
+    "key": "Efficient DNA-Based",
+    "authors": [
+      "Cihan Ruan",
+      "Rongduo Han",
+      "Yixiao Li",
+      "Shan Gao",
+      "Haoyu Wu",
+      "Nam Ling"
+    ],
+    "source": "https://www.scu.edu/media/school-of-engineering/pdfs/faculty-and-staff/faculty-pages/Ling-CV.pdf"
+  },
+  {
+    "key": "JoyAI-LLM Flash:",
+    "authors": [],
+    "source": "Site owner instruction, 2026-12-09",
+    "role_en": "Contributor",
+    "role_zh": "贡献者",
+    "contributor": true
+  }
+]

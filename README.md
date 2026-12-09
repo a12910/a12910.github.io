@@ -23,3 +23,7 @@ Only this directory is intended for publication; source CVs, private backups and
 ## Publication archive and portrait
 
 `publications.html` contains 26 public publications, accepted papers, reports and protocols, grouped by field. Unconfirmed submissions are omitted. First and co-first authored works have the `first-author` class. The portrait uses CSS cropping of the supplied original in `assets/`; adjust `.profile-photo img` to change the visible crop. Language choice is carried between the home and archive pages.
+
+## Publication authors
+
+Author names and source references are maintained in `data/publication-authors.json`. After editing them, run `python3 scripts/update_publication_authors.py` to update both static pages. Rongduo Han is bold in author lists. JoyAI-LLM is listed as a contributor-only technical report without an author list.
